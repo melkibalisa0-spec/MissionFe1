@@ -1,0 +1,482 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* HEADER */
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 120px; /* Default desktop */
+  background: rgba(24, 26, 28, 1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  height: 120px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 40px;
+}
+
+#header img {
+  height: 32px;
+}
+
+.header-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+/* HERO */
+#hero {
+  width: 100vw;
+  height: 70vh;
+  margin-left: calc(-50vw + 50%);
+  padding-top: 72px;
+  background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.1),
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 1)
+    ),
+    url("/images/tentara.png") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  padding: 0 120px; /* Default desktop */
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero-controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.hero-controls button {
+  padding: 10px 18px;
+  border-radius: 20px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-main {
+  background: white;
+  color: black;
+}
+
+.hero-controls button:not(.btn-main) {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+/* MAIN */
+#continue {
+  margin-top: -80px;
+  position: relative;
+  z-index: 2;
+}
+
+#continue .film-row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - (3 * 24px)) / 4); /* 4 card pas */
+  gap: 24px;
+  overflow-x: auto;
+}
+
+#continue .film-card {
+  width: 100%;
+  height: 190px;
+}
+
+main h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* ROW */
+.film-row {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding: 10px 0;
+  scroll-behavior: smooth;
+  justify-content: flex-start;
+}
+
+.film-row::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD UMUM */
+.film-card {
+  border-radius: 10px;
+  background: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: white;
+  flex-shrink: 0;
+  aspect-ratio: 2 / 3;
+  height: auto;
+}
+
+.film-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+#top-rating .film-row,
+#trending .film-row,
+#new-release .film-row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - (4 * 24px)) / 5); /* 5 card terlihat */
+  gap: 24px;
+  overflow-x: auto;
+}
+
+#top-rating .film-card,
+#trending .film-card,
+#new-release .film-card {
+  width: 100%;
+  height: 500px;
+}
+
+.row-wrapper {
+  position: relative;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: white;
+  font-size: 28px;
+  width: 40px;
+  height: 60px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.arrow.left {
+  left: 0;
+}
+
+.arrow.right {
+  right: 0;
+}
+
+/* FOOTER */
+#footer {
+  background: #0b0b0b;
+  padding: 60px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+
+#footer > .footer-left,
+#footer > .footer-links {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 120px; /* Default desktop */
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.footer-left img {
+  height: 28px;
+  width: auto;
+}
+
+.footer-left p {
+  color: #aaa;
+  font-size: 16px;
+}
+
+.footer-links {
+  flex: 2;
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 60px;
+}
+
+.footer-links > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-links h4 {
+  color: #fff;
+  margin-bottom: 12px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.footer-links a {
+  display: block;
+  color: #aaa;
+  margin: 6px 0;
+  font-size: 20px;
+  line-height: 1.8;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.genre-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.genre-list {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  column-gap: 48px;
+  row-gap: 12px;
+}
+
+.genre-list a {
+  font-size: 20px;
+  color: #aaa;
+  text-decoration: none;
+}
+
+.genre-list a:hover {
+  color: #fff;
+}
+
+#continue,
+#top-rating,
+#trending,
+#new-release {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  padding: 40px 120px; /* Default desktop */
+}
+
+/* MEDIA QUERIES UNTUK RESPONSIVITAS */
+
+/* Tablet (769px - 1024px) */
+@media (max-width: 1024px) {
+  #header {
+    padding: 0 60px;
+    height: 100px;
+  }
+  .header-left {
+    gap: 20px;
+  }
+  .header-nav {
+    gap: 20px;
+  }
+  .header-nav a {
+    font-size: 13px;
+  }
+  #header img {
+    height: 28px;
+  }
+  .avatar {
+    width: 28px;
+    height: 28px;
+  }
+
+  #hero {
+    height: 60vh;
+  }
+  .hero-content {
+    padding: 0 60px;
+  }
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  #continue,
+  #top-rating,
+  #trending,
+  #new-release {
+    padding: 30px 60px;
+  }
+  main h2 {
+    font-size: 20px;
+  }
+  #top-rating .film-row,
+  #trending .film-row,
+  #new-release .film-row {
+    grid-auto-columns: calc((100% - (3 * 20px)) / 4); /* 4 card */
+    gap: 20px;
+  }
+  #top-rating .film-card,
+  #trending .film-card,
+  #new-release .film-card {
+    height: 400px;
+  }
+
+  #footer > .footer-left,
+  #footer > .footer-links {
+    padding: 0 60px;
+  }
+  .footer-links {
+    gap: 40px;
+  }
+  .footer-links h4 {
+    font-size: 20px;
+  }
+  .footer-links a {
+    font-size: 18px;
+  }
+  .genre-list {
+    grid-template-columns: repeat(3, auto); /* Kurangi kolom genre */
+    column-gap: 30px;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  #header {
+    padding: 0 20px;
+    height: 80px;
+  }
+  .header-left {
+    gap: 10px;
+  }
+  .header-nav {
+    gap: 10px;
+  }
+  .header-nav a {
+    font-size: 12px;
+  }
+  #header img {
+    height: 24px;
+  }
+  .avatar {
+    width: 24px;
+    height: 24px;
+  }
+
+  #hero {
+    height: 50vh;
+  }
+  .hero-content {
+    padding: 0 20px;
+  }
+  .hero-content h1 {
+    font-size: 24px;
+  }
+  .hero-content p {
+    font-size: 14px;
+  }
+  .hero-controls button {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  #continue {
+    margin-top: -40px;
+  }
+  #continue,
+  #top-rating,
+  #trending,
+  #new-release {
+    padding: 20px;
+  }
+  main h2 {
+    font-size: 18px;
+  }
+  #continue .film-row {
+    grid-auto-columns: calc((100% - (2 * 16px)) / 3); /* 3 card */
+    gap: 16px;
+  }
+  #continue .film-card {
+    height: 140px;
+  }
+  #top-rating .film-row,
+  #trending .film-row,
+  #new-release .film-row {
+    grid-auto-columns: calc((100% - (2 * 16px)) / 3); /* 3 card */
+    gap: 16px;
+  }
+  #top-rating .film-card,
+  #trending .film-card,
+  #new-release .film-card {
+    height: 300px;
+  }
+  .arrow {
+    width: 30px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  #footer {
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 0;
+  }
+  #footer > .footer-left,
+  #footer > .footer-links {
+    padding: 0 20px;
+  }
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .footer-links h4 {
+    font-size: 18px;
+  }
+  .footer-links a {
+    font-size: 16px;
+  }
+  .genre-list {
+    grid-template-columns: repeat(2, auto); /* 2 kolom genre di mobile */
+    column-gap: 20px;
+  }
+}

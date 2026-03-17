@@ -1,0 +1,303 @@
+
+
+/* ========== BODY ========== */
+.register-page {
+  background-image: url(/images/daftar.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* ========== CARD ========== */
+.card-container{
+width: 306px;
+height: auto;
+background-color: rgba(24, 26, 28, 0.84);
+border-radius: 16px;
+padding: 24px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 20px;
+color: white;
+}
+
+/* ========== LOGO ========== */
+.logo-row{
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 2.31px;
+}
+
+
+/* ========== TITLE ========== */
+.card-title{
+font-weight: 400;
+font-size: 10px;
+line-height: 140%;
+letter-spacing: 0.2px;
+}
+
+.card-title p:first-child{
+font-weight: 700;
+font-size: 18px;
+line-height: 140%;
+letter-spacing: 0.2px;
+text-align: center;
+margin-bottom: 20px;
+}
+
+/* ========== FORM ========== */
+.card-form{
+width: 100%;
+display: flex;
+flex-direction: column;
+gap: 6px;
+}
+
+.input-grup{
+margin-bottom:6px;
+}
+
+/* ========== PASSWORD ========== */
+.password-wrapper{
+position: relative;
+margin-bottom: 6px;
+}
+
+.password-icon{
+position: absolute;
+right: 14px;
+top: 50%;
+transform: translateY(-50%);
+width: 16px;
+height: 16px;
+cursor: pointer;
+opacity: 0.7;
+}
+
+/* ========== INPUT ========== */
+.label-form{
+display: block;
+font-weight: 500;
+font-size: 10px;
+line-height: 140%;
+letter-spacing: 0.2px;
+color: rgba(255, 255, 255, 1);
+}
+
+.input-form{
+display: block;
+width: 100%;
+height: 40px;
+border-radius: 16px;
+border: 1px solid rgba(231, 227, 252, 0.23);
+background-color: transparent;
+padding: 6px 12px 6px 12px;
+font-size: 12px;
+color: rgba(193, 194, 196, 1);
+padding-right: 40px;
+}
+
+/* ========== LINKS ========== */
+.form-links{
+width: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-top: 8px;
+}
+
+.form-links p{
+margin: 0;
+font-size: 10px;
+line-height: 140%;
+color: rgba(255,255,255,0.8);
+}
+
+.form-links span{
+color: white;
+font-weight: 600;
+cursor: pointer;
+}
+
+/* ========== BUTTONS ========== */
+.form-button{
+width: 100%;
+height: 30px;
+border-radius: 14px;
+border: 0.58px solid rgba(231, 227, 252, 0.23);
+background: rgba(61, 65, 66, 1);
+color: white;
+font-weight: 600;
+font-size: 10px;
+cursor: pointer;
+letter-spacing: 0.2px;
+}
+
+.form-button1{
+width: 100%;
+height: 30px;
+border-radius: 14px;
+border: 0.58px solid rgba(231, 227, 252, 0.23);
+background: transparent;
+color: white;
+font-weight: 600;
+font-size: 10px;
+cursor: pointer;
+letter-spacing: 0.2px;
+}
+
+.form-button2{
+width: 10px;
+height: 10px;
+margin-right: 10px;
+}
+
+.form-button3{
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 10px;
+font-weight: 500;
+color:rgba(157, 158, 161, 1);
+}
+
+/* ========== DESKTOP ========== */
+@media screen and (min-width: 1024px) {
+
+.card-container{
+width: 529px;
+max-width: none;
+min-height: auto;
+padding: 40px;
+gap: 37px;
+border-radius: 16px;
+background-color: rgba(24, 26, 28, 0.84);
+}
+
+.card-container > img{
+width: 163px;
+height: auto;
+}
+
+.card-title{
+font-size: 16px;
+margin-top: 0;
+}
+
+.card-title p:first-child{
+font-size: 32px;
+margin-bottom: 8px;
+}
+
+.input-grup{
+margin-bottom:6px;
+}
+
+.password-wrapper{
+position: relative;
+}
+
+.password-icon{
+position: absolute;
+right: 16px;
+top: calc(50% + 16px);
+transform: translateY(-50%);
+width: 20px;
+height: 20px;
+cursor: pointer;
+}
+
+.label-form{
+font-weight: 500;
+font-size: 18px;
+margin-bottom: 6px;
+}
+
+.input-form{
+height: 50px;
+border: 1px solid rgba(231, 227, 252, 0.23);
+border-radius: 24px;
+background-color: transparent;
+padding: 14px 20px;
+font-size: 16px;
+}
+
+.form-button{
+height: 50px;
+border-radius: 24px;
+border: 1px solid rgba(231, 227, 252, 0.23);
+color: white;
+font-size: 16px;
+cursor: pointer;
+}
+
+.form-button1{
+width: 100%;
+height: 50px;
+border-radius: 24px;
+border: 1px solid rgba(231, 227, 252, 0.23);
+background: transparent;
+color: white;
+font-weight: 600;
+font-size: 16px;
+cursor: pointer;
+letter-spacing: 0.2px;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+}
+
+.form-button2{
+width: 18px;
+height: 18px;
+margin: 0;
+}
+
+.form-button3{
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 14px;
+font-weight: 500;
+color:rgba(157, 158, 161, 1);
+}
+
+
+
+.logo-row img{
+height: 43px;
+width: auto;
+}
+
+.card-form{
+width: 100%;
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+
+.form-links{
+width: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-top: 6px;
+}
+
+.form-links p{
+margin: 0;
+font-size: 16px;
+line-height: 140%;
+color: rgba(255,255,255,0.8);
+}
+
+}
